@@ -8,7 +8,21 @@ Liikenne internetissä liikkuu IP-osoitteen perusteella. KÖyttäjät eivät kui
 Nykyisin käytetään rinnan kahta erillaista IP-osoitetietojärjestelmää **IP6** ja **IP4**.
 IPV6 on uudempi standardi, jossa osoitteen pituus on 128 bittiä, josta 48 bittiä on koneen verkkokortin osoitetta. Pääosa järjestelmistä  kuitenkin käyttää edelleen vanhaa 32 bittistä IPv4 standardia. Siinä IP-osoite on ns. looginen osoite , jonka käyttäjä tai koneen asentaja määrittelee koneelle. Sen lisäksi määritellään ns. **verkkopeite** eli  **maski**, joka kertoo mitkä bitit osoitteesta kuuluvat verkon osoitteeseen ja mitkä ovat koneen osoitetta verkon sisällä. Lisäksi tarvitaan vielä erillinen fyysinen osoite, jota kutsutaan **MAC-osoitteeksi** (Media Access Control) 
 
+## Luokan A253 koneen asetukset
+`ipconfig /all`-komennolla katsottuna koneen verkkoasetukset ovat seuraavat:
+
+
 ```shell
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : A253-04
+   Primary Dns Suffix  . . . . . . . : starasoft.intra
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+   DNS Suffix Search List. . . . . . : starasoft.intra
+
+Ethernet adapter vEthernet (Bridged):
 
    Connection-specific DNS Suffix  . : starasoft.intra
    Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
