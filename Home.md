@@ -13,17 +13,6 @@ IPV6 on uudempi standardi, jossa osoitteen pituus on 128 bittiä, josta 48 bitti
 
 
 ```shell
-Windows IP Configuration
-
-   Host Name . . . . . . . . . . . . : A253-04
-   Primary Dns Suffix  . . . . . . . : starasoft.intra
-   Node Type . . . . . . . . . . . . : Hybrid
-   IP Routing Enabled. . . . . . . . : No
-   WINS Proxy Enabled. . . . . . . . : No
-   DNS Suffix Search List. . . . . . : starasoft.intra
-
-Ethernet adapter vEthernet (Bridged):
-
    Connection-specific DNS Suffix  . : starasoft.intra
    Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
    Physical Address. . . . . . . . . : 84-A9-3E-8C-24-92
