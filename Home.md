@@ -7,3 +7,25 @@ Liikenne internetissä liikkuu IP-osoitteen perusteella. KÖyttäjät eivät kui
 
 Nykyisin käytetään rinnan kahta erillaista IP-osoitetietojärjestelmää **IP6** ja **IP4**.
 IPV6 on uudempi standardi, jossa osoitteen pituus on 128 bittiä, josta 48 bittiä on koneen verkkokortin osoitetta. Pääosa järjestelmistä  kuitenkin käyttää edelleen vanhaa 32 bittistä IPv4 standardia. Siinä IP-osoite on ns. looginen osoite , jonka käyttäjä tai koneen asentaja määrittelee koneelle. Sen lisäksi määritellään ns. **verkkopeite** eli  **maski**, joka kertoo mitkä bitit osoitteesta kuuluvat verkon osoitteeseen ja mitkä ovat koneen osoitetta verkon sisällä. Lisäksi tarvitaan vielä erillinen fyysinen osoite, jota kutsutaan **MAC-osoitteeksi** (Media Access Control) 
+
+```shell
+
+   Connection-specific DNS Suffix  . : starasoft.intra
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
+   Physical Address. . . . . . . . . : 84-A9-3E-8C-24-92
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::abc7:12ae:9436:3f96%12(Preferred)
+   IPv4 Address. . . . . . . . . . . : 192.168.253.104(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Lease Obtained. . . . . . . . . . : Wednesday, 21 August 2024 8.48.26
+   Lease Expires . . . . . . . . . . : Thursday, 29 August 2024 8.48.24
+   Default Gateway . . . . . . . . . : 192.168.253.1
+   DHCP Server . . . . . . . . . . . : 10.66.0.2
+   DHCPv6 IAID . . . . . . . . . . . : 411347262
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2D-E0-AE-C5-84-A9-3E-8C-24-92
+   DNS Servers . . . . . . . . . . . : 10.66.0.2
+                                       10.66.0.3
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+```
