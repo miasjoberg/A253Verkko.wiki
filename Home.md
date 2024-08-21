@@ -78,7 +78,7 @@ Peitteessä  1.bittien ketjun pitää olla katkeamaton. Jos siinä on 0-bittejä
 Peitteen arvo | 128 |64 | 32 | 16 | 8 | 4 | 2 | 1 |
 Bittimaski | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 |
 
-Sallitut oktetit ovat
+Sallitut oktetit ovat:
 * 128
 * 192
 * 224
