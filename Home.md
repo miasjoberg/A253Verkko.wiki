@@ -41,10 +41,22 @@ IPv4 osoitteessa on 32 bittiä. Osoite koostuu kone-osasta (host) ja verkko-osas
 
 ### Luokalliset IP-osoitteet
 | Luokka | Bittimaski | Desimaalimaski | Osoitealue | Verkko |
-|---|---|---|---|
+|---|---|---|---|---|
 A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255 | 16 milj.
 B | /16| 255.255.0.0 | 128.0.0.0 - 191.255.255.255 | 65 536 
 C | /24 |255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
 
-Näiden lisäksi on myös D- ja E- luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten ( multicast group ). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka  (experimental) on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia. 
+Näiden lisäksi on myös D- ja E- luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten (multicast group). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka  (Experimental), johon loput osoitteet kuuluvat, on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia. 
 
+### Luokattomat  osoitteet
+Luokallisia osoitteita käytettäessä konemäärät ovat joko liian suuria tai liian pieniä. Suuret osoitesarjat  ( A- ja B-luokat) voidaan jakaa pienempiin osiin, jolloin puhutaan aliverkottamisesta (subnetting) tai pieniä osoitesarjoa voi yhdistää suuremmaksi verkoski yliverkottamalla (supernetting).
+
+Esimerkiksi jaetaan A-luokka kahdeksi n. 8 miljoonan koneen verkoksi
+
+Alkuperäinen  A-luokka `10.0.0.0/8` 16 miljoonaa konetta. Desimaalimaski on 255.0.0.0.0 (255 on binäärilukuna 11111111 eli 8 kpl. 1-bittejä)
+Jaetaan verokko kahtia lisäämällä maskiin 1 bitti `10.0.0.0/9` ja uusi desimaalimaskion 255.128.0.0
+
+`11111111 00000000 00000000 00000000` on 8 bitin maski ja desimaaliesityksenä `255.0.0.0` 
+`11111111 10000000 00000000 00000000` on 9 bitin maski ja se desimaalimaski `255.128.0.0`
+
+> :bulb: Oktetti (octet) tarkoittaa 8 bitin ryhmää. Tietoliikenteessä ei käytetä termiä tavu, koska tavu voi olla myös lyhyempi tai pidempi. Oktetti, jossa kaikki biti ovat 1-bittejä on desimaalilukuna 255. Jos kaikki bitit ovat 0:a desimaaliarvo on 0.
