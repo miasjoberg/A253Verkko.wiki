@@ -1,7 +1,7 @@
 # TCP/IP-verkot
 
 Nykyisin lähes kaikki tietoverkot toimivat **TCP/IP**-protokollan varassa. Se on lyhenne sanoista **Transmission Control Protocol / Internet Protocol**.
-Liikenne internetissä liikkuu IP-osoitteen perusteella. KÖyttäjät eivät kuitenkaan kirjoita osoitteita suoraan, vaan käyttävät koneiden nimiä. Yleensä nimi selviää hakukonetta kuten Googlea tai Bingiö käyttämällä. **DNS-palvelu ( Domain Name Service)** vaihtaa nimen sitä vastaavaksi IP-osoitteeksi.
+Liikenne internetissä liikkuu IP-osoitteen perusteella. Käyttäjät eivät kuitenkaan kirjoita osoitteita suoraan, vaan käyttävät koneiden nimiä. Yleensä nimi selviää hakukonetta kuten Googlea tai Bingiö käyttämällä. **DNS-palvelu ( Domain Name Service)** vaihtaa nimen sitä vastaavaksi IP-osoitteeksi.
 
 ## IP-osoitteet 
 
@@ -54,9 +54,15 @@ Luokallisia osoitteita käytettäessä konemäärät ovat joko liian suuria tai 
 Esimerkiksi jaetaan A-luokka kahdeksi n. 8 miljoonan koneen verkoksi
 
 Alkuperäinen  A-luokka `10.0.0.0/8` 16 miljoonaa konetta. Desimaalimaski on 255.0.0.0.0 (255 on binäärilukuna 11111111 eli 8 kpl. 1-bittejä)
-Jaetaan verokko kahtia lisäämällä maskiin 1 bitti `10.0.0.0/9` ja uusi desimaalimaskion 255.128.0.0
+Jaetaan verokko kahtia lisäämällä maskiin 1 bitti `10.0.0.0/9` ja uusi desimaalimaski on 255.128.0.0
 
 `11111111 00000000 00000000 00000000` on 8 bitin maski ja desimaaliesityksenä `255.0.0.0` 
 `11111111 10000000 00000000 00000000` on 9 bitin maski ja se desimaalimaski `255.128.0.0`
 
-> :bulb: Oktetti (octet) tarkoittaa 8 bitin ryhmää. Tietoliikenteessä ei käytetä termiä tavu, koska tavu voi olla myös lyhyempi tai pidempi. Oktetti, jossa kaikki biti ovat 1-bittejä on desimaalilukuna 255. Jos kaikki bitit ovat 0:a desimaaliarvo on 0.
+> :bulb: Oktetti (octet) tarkoittaa 8 bitin ryhmää. Tietoliikenteessä ei käytetä termiä tavu, koska tavu voi olla myös lyhyempi tai pidempi. Oktetti, jossa kaikki bitit ovat 1-bittejä on desimaalilukuna 255. Jos kaikki bitit ovat 0:a desimaaliarvo on 0.
+
+| Painoarvo | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0
+|---|---|---|---|---|---|---|---|
+2:n potenssi  | 2^7^ | 2^6^ |  2^5^ |  2^4^ |  2^3 |  2^2^ |  2^1^ |  2^0^
+Desimaaliluku | 128 |64 | 32 | 16 | 8 | 4 | 2 | 1 |
+ 
