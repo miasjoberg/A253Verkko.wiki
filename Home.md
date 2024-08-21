@@ -34,5 +34,17 @@ IPV6 on uudempi standardi, jossa osoitteen pituus on 128 bittiä, josta 48 bitti
 ```
 Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
 
-![LuokanVerkko](https://github.com/user-attachments/assets/bc8f7489-7670-4cee-84c9-9d40f549a3bc)
+![LuokanVerkko](https://github.com/user-attachments/assets/7c93ad52-5102-453a-aa04-d0bc30cb6a46)
+
+## IPv4-osoitteet
+IPv4 osoitteessa on 32 bittiä. Osoite koostuu kone-osasta (host) ja verkko-osasta (network). Teoriassa verkko-osassa voi olla 1-31 bittiä, mutta käytännössä raja yleensä vedetään 8 bitin välein, jolloin puhutaan **luokallisista** (class based) osoitteista.Reitittimissä ja operaattoreiden asiakasverkoissa käytetään yleensä luokattomia (Classless Inter Domain Routing) osoitteita, joissa maski määritellään tarpeen mukaan.
+
+### Luokalliset IP-osoitteet
+| Luokka | Bittimaski | Desimaalimaski | Osoitealue | Verkko |
+|---|---|---|---|
+A | /8 | 255.0.0.0 | 0.0.0.0 - 127.255.255.255 | 16 milj.
+B | /16| 255.255.0.0 | 128.0.0.0 - 191.255.255.255 | 65 536 
+C | /24 |255.255.255.0 | 192.0.0.0 - 223.255.255.255 | 256
+
+Näiden lisäksi on myös D- ja E- luokka. Ne eivät kuitenkaan ota kantaa verkkobittien määrään. D-luokka on ryhmäosotteita varten ( multicast group ). Osoitteen alkuosa (ensimmäinen oktetti) on väliltä 224 - 239. E-luokka  (experimental) on tarkoitettu tilapäiseen käyttöön, kun kehitetään uusia protokollia. 
 
