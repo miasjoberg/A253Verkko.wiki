@@ -32,3 +32,7 @@ IPV6 on uudempi standardi, jossa osoitteen pituus on 128 bittiä, josta 48 bitti
    NetBIOS over Tcpip. . . . . . . . : Enabled
 
 ```
+Näiden tietojen perusteella saadaan piirrettyä kaaviokuva luokan verkosta:
+
+![LuokanVerkko](https://github.com/user-attachments/assets/bc8f7489-7670-4cee-84c9-9d40f549a3bc)
+
