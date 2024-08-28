@@ -54,7 +54,7 @@ Luokallisia osoitteita käytettäessä konemäärät ovat joko liian suuria tai 
 
 Esimerkiksi jaetaan A-luokka kahdeksi n. 8 miljoonan koneen verkoksi
 
-Alkuperäinen  A-luokka `10.0.0.0/8` 16 miljoonaa konetta. Desimaalimaski on 255.0.0.0.0 (255 on binäärilukuna 11111111 eli 8 kpl. 1-bittejä)
+Alkuperäinen  A-luokka `10.0.0.0/8` 16 miljoonaa konetta. Desimaalimaski on 255.0.0.0 (255 on binäärilukuna 11111111 eli 8 kpl. 1-bittejä)
 Jaetaan verokko kahtia lisäämällä maskiin 1 bitti `10.0.0.0/9` ja uusi desimaalimaski on 255.128.0.0
 
 `11111111 00000000 00000000 00000000` on 8 bitin maski ja desimaaliesityksenä `255.0.0.0` 
