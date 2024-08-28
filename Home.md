@@ -124,7 +124,15 @@ Yleensä tätä tehdään C-luokkien osoiteilla . Esim. käytössä on 192.168 -
 
 > :warning: Yhdistäminen pitää aika aloittaa alusta eli esim. verkosta 192.168.0.0.
 Esim. verkkojen 192.168.1.0 ja  192.168.2.0 yhdistäminen ei ole mahdollista. Suuremman osoitesarjan jakaminen pienempiin verkkoihin on paljon helpompaa. Yliverkotuksessa kannattaa käyttää verkkolaskinta , koska se estää väärien verkkojen yhdistämiset.
-https://www.calculator.net/ip-subnet-calculator.html
-### Looginen ja fyysinen
+
+### Julkiset ja yksityiset osoitteet
+Internetissä tapahtuvassa liikenteessä  IP-osoite on ostettava ja rekisteröitävä organisaatiolle. Julkisesti näkyville palvelimille ja organisaation Internettiin yhdistettävällä reitittimellä pitää olla tälläinen **julkinen (public)** osoite.
+Organisaatioiden sisäisissä verkoissa sen sijaa käytetään **yksityisiä (private)** osoitteita , joita kukaan ei omista. Nämä osoitteet muutetaan Internettiin suuntautuvassa liikenteessä julkisiksi osoitteiksi ** osoitteenkääntöpalvelun ( NAT, Network Address Translation)** avulla. Yksityisiä osoitteita kutsutaa myös **Intranet** osoitteiksi. Käytettävissä olevat yksityisosoitteet ilmenevät seuraavassa taulukossa.
+
+| Luokka | Sarjat |
+|---|---|
+A | 10.0.0.0/8
+B | 192.16.0.0/16 - 172.31.0.0/16
+C | 192.168.0.0/24 - 192.168.255.0/24    
 
  
