@@ -115,7 +115,8 @@ Taulukon kolmessa ensimmäisessä esimerkissä verkkoa - ja koneosan raja menee 
 * '10' koneosoite, 2 desimaalilukuna
 * '11' suunnattu levitysosoite, 3 desimaalilukuna
 
-### Yliverkotus
+![kotiverkko](https://github.com/user-attachments/assets/1172a14e-e2a4-4ee4-9999-787b68754510)
+
 Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa.
 Yleensä tätä tehdään C-luokkien osoiteilla . Esim. käytössä on 192.168 -alkuisia luokkia.
 
@@ -134,5 +135,7 @@ Organisaatioiden sisäisissä verkoissa sen sijaa käytetään **yksityisiä (pr
 A | 10.0.0.0/8
 B | 192.16.0.0/16 - 172.31.0.0/16
 C | 192.168.0.0/24 - 192.168.255.0/24    
+
+### Looginen ja fyysinen osoite
 
  
