@@ -141,8 +141,7 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 Kun tietokone haluaa lähettää dataa toiselle tietokoneella, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
 
 
-
-![arp-kysely](https://github.com/user-attachments/assets/5d72615e-e74a-4b98-8845-1f041d505a44)
+![arp-kysely](https://github.com/user-attachments/assets/522be73d-9002-478c-b344-1e6dc1238805)
 
 
 ### Lähettäjä ja vastaanottaja samassa verkossa
