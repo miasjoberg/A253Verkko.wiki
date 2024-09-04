@@ -11,3 +11,5 @@ Kuljetuskerroksella toimi kaksi protokollaa **TCP (Transmission Control Protocol
 TCP on tarkoitettu suurempien ja luotettavuuttqa vaativien datasiirto-operaatioiden suorittamiseen UDP taas suunniteltu lyhyiden viestien lähettämiseen.
 
 Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko osan perusteella. **ICMP (Internet Cotrol Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden asetusten muuttamisen tai muutoksista ilmoittamisen. **PING-sovellus ( Packet Internet Grapher) käyttää ICMP-protokollaa. **IGMP(INternet Group Management Protocol) mahdollistaa ryhmäosoitteiden ylläpidon(D-luokan osoitteet) **GRE Generic Routin Encapsulation) mahdollistaa erilaisten  VPN-ratkaisujen (Virtual Private Network) toiminnan. 
+
+Liityntäkerrosten Ethernet-protokolla tarjoaa fyysiset  MAC-osoitteet lähiverkkokäyttöön ja sen avlla varmistetaan että vastaanotetut datapaketit ovat ehjiä. 
