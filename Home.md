@@ -98,7 +98,7 @@ kpl. ässä tapauksessa n. 16 miljoonaa. KOneita verkossa kuitenkin olla vain 2<
 Verkon osoitteessa kaikki bitit ovat 0-bittejä. Esim. luokan verkon verkko-osoitte  on '192.168.253.0/24' Viimeinen oktetti on bin''rilukuna '00000000' ja desimaalilukuna 0.
 
 #### Levitysosoite
-Kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on '192.168.253.255/24' ,jossa viimeinen oktetti on binäärimuodossa '11111111'  ja desimaaliluvussa 255. Tästä osoitteesta käytetään yleensä nimitystä **broadcast-osoite**. Täsmällinen termi olisi sunnattu levitysosoita (directed broadcast). Tämän lisäksi puhutaan yleislevitysosoitteesta ( broadcast address), jonka avulla lähetetään viesti kaikkien verkkojen kaikille koneille. Osoite on silloin '255.255.255.255'. Tällä osoitteella varustettuna liikennettä ei saa päästää oman organisaation ulkopuolelle.
+Kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on '192.168.253.255/24' ,jossa viimeinen oktetti on binäärimuodossa '11111111'  ja desimaaliluvussa 255. Tästä osoitteesta käytetään yleensä nimitystä **broadcast-osoite**. Täsmällinen termi olisi sunnattu levitysosoite (directed broadcast). Tämän lisäksi puhutaan yleislevitysosoitteesta ( broadcast address), jonka avulla lähetetään viesti kaikkien verkkojen kaikille koneille. Osoite on silloin '255.255.255.255'. Tällä osoitteella varustettuna liikennettä ei saa päästää oman organisaation ulkopuolelle.
 
 Esimerkkejä seuraavassa taulukossa:
 | IP-osoite | Verkon osoite | Suunnattu levitysosoite |
@@ -140,7 +140,8 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 ### Looginen ja fyysinen osoite
 Kun tietokone haluaa lähettää dataa toiselle tietokoneella, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
 
-ARP-kysely drawio
+![arp-kysely](https://github.com/user-attachments/assets/0af77fce-36cc-42a5-b0a6-d32d2745f422)
+
 
 ### Lähettäjä ja vastaanottaja samassa verkossa
 1. Verrataan omaa IP-osoitetta 192.168.253.100 ja maskia /24 toisen koneen IP-osoitteeseen 192.168.253.110 ja omaan maskiin /24
