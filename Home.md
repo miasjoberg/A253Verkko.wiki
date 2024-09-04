@@ -140,7 +140,8 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 ### Looginen ja fyysinen osoite
 Kun tietokone haluaa lähettää dataa toiselle tietokoneella, se selvittää ensin ovatko IP-osoitteet samassa verkossa vai eri verkoissa.
 
-![arp-kysely](https://github.com/user-attachments/assets/0af77fce-36cc-42a5-b0a6-d32d2745f422)
+
+![arp-kysely](https://github.com/user-attachments/assets/d4cbdb59-8285-4a96-920e-ce43e3a38f38)
 
 
 ### Lähettäjä ja vastaanottaja samassa verkossa
