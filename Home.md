@@ -164,6 +164,7 @@ Kysytään ARP-kyselyllä reitittimen fyysinen osoite
 ARP-kyselyiden vastaukset tallennetaan tietokoneen ARP-välimuistiin ( ARP Cache) Windows koneissa tietoa pidetään välimuistissa 4 minuuttia. Aktivilaitteiden ARP-välimuisteissa yleensä puoli tuntia. ARP-välimuistin saa näkyviin komennolla 'arp -a'
 
 '''shell
+
 C:\Users\mia.sjoberg>arp -a
 
 Interface: 192.168.253.104 --- 0xb
