@@ -18,7 +18,7 @@ Liityntäkerrosten Ethernet-protokolla tarjoaa fyysiset  MAC-osoitteet lähiverk
 
 ![Kapselointi2](https://github.com/user-attachments/assets/66e483b4-0d31-450e-ba27-e5de9f3c2162)
 
-Kuvassa näkyy kapsleoinnin periaate. Ethenet-kehys kuljettaa sisällään IP-oakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim, http tai https. JOkainen kerros lisää dataan omat **otsakkeensa (header** TCP porttinumeron, IP IP-osoitteen ja verkkokortti  MAC-osoitteesee. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osotteita, eikä ota kansaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen ta aktiivilaitteen reititys tutkii vain IP-osotteita jne.
+Kuvassa näkyy kapseleoinnin periaate. Ethenet-kehys kuljettaa sisällään IP-pakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim, http tai https. Jokainen kerros lisää dataan omat **otsakkeensa (header** TCP porttinumeron, IP IP-osoitteen ja verkkokortti  MAC-osoitteesee. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osotteita, eikä ota kansaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen ta aktiivilaitteen reititys tutkii vain IP-osotteita jne.
 
 ## Porttinumerot ja socketit
 
