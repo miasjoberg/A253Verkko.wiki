@@ -25,3 +25,26 @@ Kuvassa näkyy kapseleoinnin periaate. Ethenet-kehys kuljettaa sisällään IP-p
 Soketti (socket) tarkoittaa sanamukaisesti pistotulppaa. Töpseissä on kaksi nastaa. Samoin tiekoliikenneyhteys  muodostuu kahden tiedon IP-osoitteen ja porttinumeron perusteella. Palvelinsovelluksilla on aina tietty kiinteä porttinumero. Esim. Web-sovellusten http:n porttinumero on 80, SQL Serverin 1433. Asiakasohjelma , kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selsin muodostaa yhteyden web-palvelimeen sen IP-osooitteen ja TCP-porttinumeron `80` perusteella. Samalla se ilmoittaa oman IP-osoitteensa IP-datagrammissa ja sen portin numero, johon halaa ladata sivun TCP.segmentin lähettäjän porttinumeron avulla.
 
 Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja on käytössä. Palvelimen portit eli ns. kuuntelevat portit voi selvittää komennolla `netstat` -a`
+
+```shell
+  TCP    0.0.0.0:49665          A253-06:0              LISTENING
+  TCP    0.0.0.0:49668          A253-06:0              LISTENING
+  TCP    0.0.0.0:49669          A253-06:0              LISTENING
+  TCP    0.0.0.0:49670          A253-06:0              LISTENING
+  TCP    0.0.0.0:49684          A253-06:0              LISTENING
+  TCP    0.0.0.0:49685          A253-06:0              LISTENING
+  TCP    0.0.0.0:49736          A253-06:0              LISTENING
+  TCP    0.0.0.0:49757          A253-06:0              LISTENING
+  TCP    127.0.0.1:49732        A253-06:49733          ESTABLISHED
+  TCP    127.0.0.1:49733        A253-06:49732          ESTABLISHED
+  TCP    127.0.0.1:63990        A253-06:0              LISTENING
+  TCP    172.27.32.1:139        A253-06:0              LISTENING
+  TCP    192.168.253.106:139    A253-06:0              LISTENING
+  TCP    192.168.253.106:7680   A251-00:51741          TIME_WAIT
+  TCP    192.168.253.106:7680   A251-10:63835          TIME_WAIT
+```
+ 
+- Jos tilanne on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen koneeseen.
+- Jos tilanne on `TIME_WAIT` niin se kertoo, että yhteyttä ollaan lopettamassa, mutta ootetaan vielä mahdollisia puuttuvia paketteja.
+- Jos tilanne on `CLOSE_WAIT` niin yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta.
+- Jos tilanne on `LISTENING` niin se kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
