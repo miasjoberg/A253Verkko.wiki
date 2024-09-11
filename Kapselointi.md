@@ -76,7 +76,7 @@ Taulukossa  ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahso
 0.0.0.0 : 0 | 83.138.183.2 : 80 | 0.0.0.0 : 0 | 292.168.253.10 : 8080 
 0.0.0.0 : 0 | 83.138.183.2 : 447 | 0.0.0.0 : 0 | 292.168.253.10 : 447
 
-Edellisessä erimerkissä sisäverkon koneeseen `192.168.253.10` on asennettu web-palvelin, joka käyttää http-porttina TCP-porttia `8080` ja https-porttia vakiporttina `447`. Merkintä `0.0.0.0.` tarkoittaa mitä tahansa IP-osoitetta. Samoin portti `0`tarkoittaa mitä tahansa porttia. Merkintä `255.255.255.255`taas tarkoittaa kaikkia IP-osoitteita. Lisäksi on hyvä muistaa, että A-luokan osoitesqarja `127.0.0.0/8`on tarkoitettu tietokoneen sisäiseen käyttöön , vaikka siitä käytetään vain **loopback**-osoitetta `123.0.0.1`
+Edellisessä erimerkissä sisäverkon koneeseen `192.168.253.10` on asennettu web-palvelin, joka käyttää http-porttina TCP-porttia `8080` ja https-porttia vakiporttina `447`. Merkintä `0.0.0.0.` tarkoittaa mitä tahansa IP-osoitetta. Samoin portti `0` tarkoittaa mitä tahansa porttia. Merkintä `255.255.255.255` taas tarkoittaa kaikkia IP-osoitteita. Lisäksi on hyvä muistaa, että A-luokan osoitesarja `127.0.0.0/8`on tarkoitettu tietokoneen sisäiseen käyttöön, vaikka siitä käytetään vain **loopback**-osoitetta `123.0.0.1`
 
 
 
