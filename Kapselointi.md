@@ -74,5 +74,23 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 ![Soketit drawio](https://github.com/user-attachments/assets/d1943d9a-e881-4597-9985-dd5f5e665b53)
 
 
-Työaseman täytyy tietää palvelimien  IP-osoite ja palvelinohjelmien  käyttämä kuljetusprotokolla (TCP TA UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, etetä portiksi valitaan jokin yli 1024 oleva portt, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa  yli 10 000.
+Työaseman täytyy tietää palvelimien  IP-osoite ja palvelinohjelmien  käyttämä kuljetusprotokolla (TCP TA UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, etetä portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa  yli 10 000.
+
+# OSOITTEENKÄÄNTÖPALVELU
+Edellisessä kuvassa työaseat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käysä suoraan internet-liikennettä. Työsaeman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internettiin. IPv4-toteutuksisa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen  (Network Address Translation) avulla.
+Alkuperäinen NAT, toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka asennetaan  koneille silloin, ku ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT (Network Address an Port Translation), jossa kaikki sisäverkon koneet käyttävät intener-liikenteessä reitittimen julkista IP-osoitetta ja muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation) Arkikielessä termi on yleensä pelkkä NAT. 
+
+
+![Soketit1-Page-2 drawio](https://github.com/user-attachments/assets/f354e2b6-d835-435a-8c96-c794c3150409)
+
+Kuvassa Napt-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen 
+julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
+
+
+| Alkuperäinen | Muutettu |
+|---|---|
+| Lähettäjä | Vastaanottaja |Lähettäjä | Vastaanottaja |
+
+
+
 
