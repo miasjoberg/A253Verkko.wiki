@@ -59,15 +59,17 @@ Edellisessä kuvassa työaseat käyttävät intranet-osoitteita, joista ei voi t
 Alkuperäinen NAT, toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka asennetaan  koneille silloin, ku ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT (Network Address an Port Translation), jossa kaikki sisäverkon koneet käyttävät intener-liikenteessä reitittimen julkista IP-osoitetta ja muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation) Arkikielessä termi on yleensä pelkkä NAT. 
 
 
-![Soketit1-Page-2 drawio](https://github.com/user-attachments/assets/f354e2b6-d835-435a-8c96-c794c3150409)
+![Nat drawio](https://github.com/user-attachments/assets/c0595fd5-004b-48c1-82f4-aeaebfb3ceb9)
+
 
 Kuvassa Napt-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen 
 julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
 
 
-| Alkuperäinen | Muutettu |
-|---|---|
-| Lähettäjä | Vastaanottaja |Lähettäjä | Vastaanottaja |
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaaja | Muutettu Lähetttäjä | Muutettu Vastaanottaja |
+|---|---|---|---|
+192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.13.2 : 10001 | 135.181.140.230 : 447
+192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.13.2 : 10002 | 135.181.140.230 : 447
 
 
 
