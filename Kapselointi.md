@@ -18,7 +18,7 @@ Liityntäkerrosten Ethernet-protokolla tarjoaa fyysiset  MAC-osoitteet lähiverk
 
 ![Kapselointi2](https://github.com/user-attachments/assets/66e483b4-0d31-450e-ba27-e5de9f3c2162)
 
-Kuvassa näkyy kapseleoinnin periaate. Ethenet-kehys kuljettaa sisällään IP-pakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim, http tai https. Jokainen kerros lisää dataan omat **otsakkeensa (header** TCP porttinumeron, IP IP-osoitteen ja verkkokortti  MAC-osoitteesee. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osotteita, eikä ota kansaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen ta aktiivilaitteen reititys tutkii vain IP-osotteita jne.
+Kuvassa näkyy kapseloinnin periaate. Ethenet-kehys kuljettaa sisällään IP-pakettia, jonka sisällä on TCP-paketti, jonka sisällä taas sovelluksen protokolla, esim, http tai https. Jokainen kerros lisää dataan omat **otsakkeensa (header** TCP porttinumeron, IP IP-osoitteen ja verkkokortti  MAC-osoitteesee. Terminä kapselointi tarkoittaa sitä, että verkkokortti tutkii vain MAC-osotteita, eikä ota kansaa IP-osoitteeseen tai porttinumeroihin. Tietokoneen ta aktiivilaitteen reititys tutkii vain IP-osotteita jne.
 
 ## Porttinumerot ja socketit
 
@@ -54,8 +54,10 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 
 Työaseman täytyy tietää palvelimien  IP-osoite ja palvelinohjelmien  käyttämä kuljetusprotokolla (TCP TA UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, etetä portiksi valitaan jokin yli 1024 oleva portti, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa  yli 10 000. Soketit esitetään usein muodossa _IPosoite_':'_porttinumero
 
-# OSOITTEENKÄÄNTÖPALVELU
+# Osoitteenkääntöpalvelu
+
 Edellisessä kuvassa työaseat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käysä suoraan internet-liikennettä. Työsaeman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internettiin. IPv4-toteutuksisa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen  (Network Address Translation) avulla.
+
 Alkuperäinen NAT, toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka asennetaan  koneille silloin, ku ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT (Network Address an Port Translation), jossa kaikki sisäverkon koneet käyttävät intener-liikenteessä reitittimen julkista IP-osoitetta ja muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation) Arkikielessä termi on yleensä pelkkä NAT. 
 
 ![Nat drawio](https://github.com/user-attachments/assets/2f5f80d5-a055-4dd5-9905-b4f54e88e95b)
