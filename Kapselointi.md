@@ -8,7 +8,7 @@ Edellisessä kuvassa näkyy TCP/IP protokollapinon rakenne. Ylin kerros on ns. s
 Kuljetuskerroksella toimi kaksi protokollaa **TCP (Transmission Control Protocol)** ja **UDP (User Datagram Protocol)**. Niiden tehtävänä on pilkkoa asiakkaan ja palvelimien välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin(protocol data unit) eli ns. paketteihin (packet). Kupljetuskerroksen tiesoita tärkein on porttinumero ( port number) , joka kertoo pakettia lähettävän ja vastaanottavan ohjelman.
 
 
-TCP on tarkoitettu suurempien ja luotettavuuttqa vaativien datasiirto-operaatioiden suorittamiseen UDP taas suunniteltu lyhyiden viestien lähettämiseen.
+TCP on tarkoitettu suurempien ja luotettavuuttaa vaativien datasiirto-operaatioiden suorittamiseen UDP taas suunniteltu lyhyiden viestien lähettämiseen.
 
 Internet-kerros huolehtii reitityksestä IP-osoitteiden verkko osan perusteella. **ICMP (Internet Cotrol Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden asetusten muuttamisen tai muutoksista ilmoittamisen. **PING-sovellus ( Packet Internet Grapher) käyttää ICMP-protokollaa. **IGMP(INternet Group Management Protocol) mahdollistaa ryhmäosoitteiden ylläpidon(D-luokan osoitteet) **GRE Generic Routin Encapsulation) mahdollistaa erilaisten  VPN-ratkaisujen (Virtual Private Network) toiminnan. 
 
@@ -58,9 +58,7 @@ Työaseman täytyy tietää palvelimien  IP-osoite ja palvelinohjelmien  käytt�
 Edellisessä kuvassa työaseat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käysä suoraan internet-liikennettä. Työsaeman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internettiin. IPv4-toteutuksisa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen  (Network Address Translation) avulla.
 Alkuperäinen NAT, toimii siten, että organisaatiolla on esim. 100 kpl julkisia IP-osoitteita, jotka asennetaan  koneille silloin, ku ne liikennöivät internettiin. Nykyisin kuitenkin käytetään NAPT (Network Address an Port Translation), jossa kaikki sisäverkon koneet käyttävät intener-liikenteessä reitittimen julkista IP-osoitetta ja muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation) Arkikielessä termi on yleensä pelkkä NAT. 
 
-
-![Nat drawio](https://github.com/user-attachments/assets/c0595fd5-004b-48c1-82f4-aeaebfb3ceb9)
-
+![Nat drawio](https://github.com/user-attachments/assets/2f5f80d5-a055-4dd5-9905-b4f54e88e95b)
 
 Kuvassa Napt-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen 
 julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
@@ -70,6 +68,8 @@ julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteen
 |---|---|---|---|
 192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.13.2 : 10001 | 135.181.140.230 : 447
 192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.13.2 : 10002 | 135.181.140.230 : 447
+
+Taulukossa  ei todellisuusdeewsa muuteta vastaanottajan sokettia,. Protokolla mahsollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän  IP-sooitteet ja portit voidaan piilottaa käyttäjältä. Tätä ominaisuutta ei juurikaannykyaikana enää käytetä. Tämä esimerkki ns. dynaamisesta osoitteen käännöstä, jolla mahdollistetaan asiakkaiden (työasemien) käyttäminen yksityisistä (intranet) osoitteista. Tarvittaessa voidaan myös tehdä ns. staattinen osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää intranet-osoitetta.
 
 
 
