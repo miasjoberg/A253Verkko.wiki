@@ -71,5 +71,8 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 - Jos tilanne on `CLOSE_WAIT` niin yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta.
 - Jos tilanne on `LISTENING` niin se kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
 
-![Soketit drawio](https://github.com/user-attachments/assets/217978ad-3178-4b09-b3ae-963f38c9c21b)
+![Soketit drawio](https://github.com/user-attachments/assets/d1943d9a-e881-4597-9985-dd5f5e665b53)
+
+
+Työaseman täytyy tietää palvelimien  IP-osoite ja palvelinohjelmien  käyttämä kuljetusprotokolla (TCP TA UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket). Työaseman porttinumerot ovat **dynaamisia**, joka tarkoittaa sitä, etetä portiksi valitaan jokin yli 1024 oleva portt, joka ei ole muussa käytössä sillä hetkellä. Käytännössä numerot ovat Windows-koneissa  yli 10 000.
 
