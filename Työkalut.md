@@ -32,6 +32,7 @@ Komennon ohjeen saa näkyville interaktiivisessa tilassa `help`. Ohjeen alku nä
 ```
 `nslookup www.raseko.fi 8.8.8.8` komennolla kysytään rasekon web-palvelimen tietoja Googlen DNS-palvelimelta `8.8.8.8`.
 
+```
 ![DNS-forward](https://github.com/user-attachments/assets/49fd5d1f-96cb-4a7d-aea1-322660a240f1)
-
+```
 Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-integroidut oman sisäverkon / DNS-palvelimet. Niiden tehtävä on oman organisaation koneita koskeviin kyselyihin.  Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-plvelimille. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. JOs tietoa ei saada kysytään osoitetta juuritason palvelimilta.  
