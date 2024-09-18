@@ -28,8 +28,8 @@ Työkalu on tarkoitettu nimenselvitysongelmien hakemiseen. Komennolla on suora j
 
 Komennon ohjeen saa näkyville interaktiivisessa tilassa `help`. Ohjeen alku näyttää seuraavalta
 
-```
-```
+
+
 `nslookup www.raseko.fi 8.8.8.8` komennolla kysytään rasekon web-palvelimen tietoja Googlen DNS-palvelimelta `8.8.8.8`.
 
 ```
