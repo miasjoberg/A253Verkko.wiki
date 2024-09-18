@@ -16,11 +16,11 @@ ARP | IP-MAC-osoiteparien selvittäminen
 Työkalua käytetään testipakettien lähettämiseen. Kun yhteyttä halutaan testata, ohjelma lähettää IMCP Echo Request -viestinä testipaketin vastaanootajalle. Vastaanottaja lähettää (jos haluaa) paketin takaisin ICMP Echo Reply -viestinä. Komennolla voi selvittää nopeasti toimivatko IP-verkon peruspalvelut.
 
 `ping www.raseko.fi` selvittää saadaanko DNS-palvelusta tieto koneen IP-osoitteesta. Jos saadaan
-IP-sooite, DNS-palvelin toimii. Tarvittaessa selvitetään, onko IP-osoite oikein käyttämällä NSLOOKUP-komentoa.
+IP-osoite, DNS-palvelin toimii. Tarvittaessa selvitetään, onko IP-osoite oikein käyttämällä NSLOOKUP-komentoa.
 
 `ping 10.66.0.2` selvittää muodostuuko yhteys tiettyyn IP-osoitteeseen.
 
-```
+
 Hakasulut `[]` tarkoittavat valinnaista (optional) parametriä.
 
 ## NSLOOKUP
