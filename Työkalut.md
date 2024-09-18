@@ -126,3 +126,19 @@ Network Destination        Netmask          Gateway       Interface  Metric
         127.0.0.1  255.255.255.255         On-link         127.0.0.1    331
 ```
 Merkintä `0.0.0.0` tarkoittaa mitä tahansa verkkoa tai maskia, jota ei ole erikseen mainittu reititystaulussa. Sitä käytetään oletusreitin määrittelyyn. Oletusreitti johtaa aina lähimpään eli oletusyhdyskäytävään (default gateway) Gatewayn-sarakkeessa on sen IP-osoite `192.168.1.1.`. Interface-sarakkeessa on sen verkkokortin IP-osoite, josta on yhteys ko. reitittimeen. Metric-sarake kertoo yhteyden suhteellisen nopeuden. `127.0.0.1`-osoitetta kone käyttää keskustellessaan itsensä kanssa. `On-Link` -merkintä  tarkoittaa, ettei yhteyden muodostamiseen tarvita reititintä. 
+
+## ARP
+`arp -a komennolla nähdän onko saatu vastaus MAC-osoitetta ksokevaan kyselyyn. Jos  oman lähiverkon IP-osoitetta vastaavaa MAC-sooitetta ei ole näkyvissä syynä on yleensä se, että kone ei päällä tai 
+fyysinen yhteys on poikki.
+
+```
+Interface: 192.168.1.102 --- 0x7
+  Internet Address      Physical Address      Type
+  192.168.1.1           e4-c3-2a-19-d6-a9     dynamic
+  192.168.1.103         2c-0d-a7-06-f7-02     dynamic
+  192.168.1.255         ff-ff-ff-ff-ff-ff     static
+  224.0.0.22            01-00-5e-00-00-16     static
+```
+Ensimmäisellä rivillä on reittimen `192.168.1.1` MAC-sooite . Tästä tiedetään, että yhteys on kunnossa. Muiden kuin oman verkon koeniden liikenteen kuuluu mennä osoitteen kautta. Oman verkon MAC-osoitteiden pitää näkyä .
+
+> :warning: Windows koneessa ARP-välimuisti tyhjennetään 4 min välein. Jos halutaan tutkia vastaako kone ARP-kyselyihin, kannattaa ensin tehdä PING-testi ja katsoa vasta sitten sen jälkeen ARP-taulua. 
