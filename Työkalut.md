@@ -84,3 +84,30 @@ NETSTAT [-a] [-b] [-e] [-f] [-n] [-o] [-p proto] [-r] [-s] [-t] [-x] [-y] [inter
                 configuration information once.
 
 ```
+## IPCONFIG
+
+Näyttää koneen käytöss olevat asetukset. JOs ne on saaatu DHCP-palvelimelta, ne voidaan vaihtaa pääkäytjätilassa (run as administrator).
+
+`ipconfig /all` näyttää kaikkien verkkokorttien asetukset, myös virtuaalikorttien. `ipconfig /release poistaa DHCP-palvelimelta saadut asetukset käytöstä. `ipconfig /renew` pyytää palvelimelta uudet asetukset.
+
+## TRACERT
+Selvittää kahden koneen välillä olevat reitittimet:
+
+```
+
+C:\Windows\system32>tracert www.raseko.fi
+
+Tracing route to fi-rantala.seravo.com [135.181.140.230]
+over a maximum of 30 hops:
+
+  1     1 ms    <1 ms     1 ms  192.168.1.1
+  2     *        *        *     Request timed out.
+  3     *        *        *     Request timed out.
+  4    33 ms    18 ms    18 ms  193.229.29.198
+  5    48 ms    17 ms    17 ms  ge2-0-0-0.bbr1.hel2.fi.eunetip.net [213.192.184.78]
+  6    44 ms    18 ms    18 ms  hetzner.ficix1.ficix.fi [193.110.226.44]
+  7    52 ms    28 ms    17 ms  core31.hel1.hetzner.com [213.239.224.38]
+  8    17 ms    18 ms    17 ms  hel1-dc3-ex9k1.hetzner.com [213.239.224.126]
+
+```
+Kuvasta nähdään, että ensimmäinen reititin on koneen yhdyskäytävä (default gateway) `192.168.1.1` , josta liikkeen menee edelleen Rasekon sisäverkon reitittimille `193.229.29.198`. Seuraava IP-osoite on julkinen ja laitteella on myös nimi, joka kertoo sen kuuluvan dna:lle **FICIX** (Finnish Comerial Internet Exchange) on suomalaisten internetoperaattoreiden omistama yritys, joka huolehtii operaattoriverkkojen välisestä reitityksestä.
