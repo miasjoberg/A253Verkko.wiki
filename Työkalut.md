@@ -17,10 +17,16 @@ Työkalua käytetään testipakettien lähettämiseen. Kun yhteyttä halutaan te
 
 `ping www.raseko.fi` selvittää saadaanko DNS-palvelusta tieto koneen IP-osoitteesta. Jos saadaan
 IP-osoite, DNS-palvelin toimii. Tarvittaessa selvitetään, onko IP-osoite oikein käyttämällä NSLOOKUP-komentoa.
+`ping 10.66.0.2` selvittää muodostuuko yhteys tiettyyn IP-osoitteeseen.  Pääsääntönä palomuureissa on se, että palvelimet vastaavat ICMP Echo -viesteihin ja työasemat eivät.
 
-`ping 10.66.0.2` selvittää muodostuuko yhteys tiettyyn IP-osoitteeseen.
+```
+C:\Users\miasj>ping /?
 
-
+Usage: ping [-t] [-a] [-n count] [-l size] [-f] [-i TTL] [-v TOS]
+            [-r count] [-s count] [[-j host-list] | [-k host-list]]
+            [-w timeout] [-R] [-S srcaddr] [-c compartment] [-p]
+            [-4] [-6] target_name
+```
 Hakasulut `[]` tarkoittavat valinnaista (optional) parametriä.
 
 ## NSLOOKUP
