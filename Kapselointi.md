@@ -66,14 +66,14 @@ Kuvassa Napt-palvelu luo uudet soketit paluupaketteja varten. Niissä vastaanott
 julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
 
 
-| Alkuperäinen Lähettäjä | Alkuperäinen Vastaaja | Muutettu Lähetttäjä | Muutettu Vastaanottaja |
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaaja | Muutettu Lähetttäjä (dynaaminen) | Muutettu Vastaanottaja |
 |---|---|---|---|
 192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.13.2 : 10001 | 135.181.140.230 : 447
 192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.13.2 : 10002 | 135.181.140.230 : 447
 
 Taulukossa  ei todellisuudessa muuteta vastaanottajan sokettia. Protokolla mahsollistaa kuitenkin myös sen muuttamisen, jolloin lähettäjän  IP-sooitteet ja portit voidaan piilottaa käyttäjältä. Tätä ominaisuutta ei juurikaannykyaikana enää käytetä. Tämä esimerkki ns. dynaamisesta osoitteen käännöstä, jolla mahdollistetaan asiakkaiden (työasemien) käyttäminen yksityisistä (intranet) osoitteista. Tarvittaessa voidaan myös tehdä ns. staattinen osoitteenkääntö, jossa palvelin on sisäverkossa ja käyttää intranet-osoitetta.
 
-| Alkuperäinen Lähettäjä | Alkuperäinen Vastaaja | Muutettu Lähetttäjä (dynaaminen) | Muutettu Vastaanottaja |
+| Alkuperäinen Lähettäjä | Alkuperäinen Vastaaja | Muutettu Lähetttäjä (staattinen ) | Muutettu Vastaanottaja |
 |---|---|---|---|
 0.0.0.0 : 0 | 83.138.183.2 : 80 | 0.0.0.0 : 0 | 292.168.253.10 : 8080 
 0.0.0.0 : 0 | 83.138.183.2 : 447 | 0.0.0.0 : 0 | 292.168.253.10 : 447
