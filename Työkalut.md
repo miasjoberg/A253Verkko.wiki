@@ -33,7 +33,10 @@ Komennon ohjeen saa näkyville interaktiivisessa tilassa `help`. Ohjeen alku nä
 `nslookup www.raseko.fi 8.8.8.8` komennolla kysytään rasekon web-palvelimen tietoja Googlen DNS-palvelimelta `8.8.8.8`.
 
 ```
-![DNSForward](https://github.com/user-attachments/assets/364e7da3-bee3-4034-a7d1-3c9f1be276d6)
+
+
+![DNS-forward](https://github.com/user-attachments/assets/9eaec4d7-7e47-4518-aff3-b1e8e7c2cd4d)
+
 ```
 
 
