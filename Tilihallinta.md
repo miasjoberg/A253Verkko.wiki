@@ -14,6 +14,8 @@ Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää
 #TEHDÄÄN KÄYTTÄJIÄ csv-TIEDOSTOSTA
 #=================================
 
+´´´
+
 # Polku tiedostoon, jossa käyttäjätiedot
 $Tiedosto = "C:\Users\Administrator\Documents\Syottotaulukko.csv"
 
@@ -34,6 +36,8 @@ $Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon
 #TEHDÄÄN KÄYTTÄJIÄ csv-TIEDOSTOSTA
 #=================================
 
+´´´
+
 # Polku tiedostoon, jossa käyttäjätiedot
 $Tiedosto = "C:\Users\Administrator\Documents\Syottotaulukko.csv"
 
@@ -46,12 +50,12 @@ $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
 # Luodaan käyttäjät listassa ja aktivoidaan tunnukset
 $Lista | New-ADUser -Enabled 1 -AccountPassword $Salasana -ChangePasswordAtLogon 1
 
-# Putkitetaan lista käyttäjienluontikomennolle 
-$Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon 1 -Enabled 1
+´´´
 
 
 # Kryptataan ensimmäinen salasana
 $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
+´´´
 
 # Putkitetaan lista käyttäjienluontikomennolle
 $Käyttäjälista | New-ADUser -AccountPassword $Salasana -ChangePasswordAtLogon 1 -Enabled 1
@@ -67,6 +71,7 @@ Get-ADUser -Filter * -Properties Description | Export-Csv -Path $Tiedosto -Delim
 Käyttäjien lisäämien ryhmään
 # LISÄÄ KÄYTTÄJÄT RYHMÄÄN CSV-TIEDOSTOSTA
 # =======================================
+´´´
 
 # Tiedoston nimi ja polku
 $Tiedosto = "C:\Users\Administrator\Documents\JohtoryhmanJasenet.csv"
@@ -90,3 +95,6 @@ foreach($Rivi in $Lista)
 $Ilmoitus = "Ryhmään " + $Ryhmä + " lisättiin " + $Laskuri + " uutta jäsentä"
 
 Write-Warning $Ilmoitus
+´´´
+> 💡 Esimerkkiskrittien Excel- ja CSV-tiedostot löytyvät Code-sivustolta.
+ 
