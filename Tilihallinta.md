@@ -8,12 +8,10 @@ Suuremmisssa organisaatioissa on paljon käyttäjiä, jolloin kannattaa miettiä
  
 Silloin, kun joudutaan tekemään suuri määrä muutoksia, kannattaa käyttää PowerShell skriptejä massaluontiin.
 
-´´´
-
 ### Käyttäjien luonti CSV-tiedoston perusteella
 
-´´´
-#TEHDÄÄN KÄYTTÄJIÄ csv-TIEDOSTOSTA
+```
+# TEHDÄÄN KÄYTTÄJIÄ csv-tiedostosta
 #=================================
 
 # Polku tiedostoon, jossa käyttäjätiedot
@@ -22,28 +20,30 @@ $Tiedosto = "C:\Users\Administrator\Documents\Syottotaulukko.csv"
 # Luetaan tiedosto muuttujaan lista
 $Lista = Import-Csv -Delimiter ";" -Path $Tiedosto -Encoding Default
 
-# Määritelläään käyttäjien ensimmäinen salasa ja kryptataan se
+# Määritelläään käyttäjien ensimmäinen salasana ja kryptataan se
 $Salasana = ConvertTo-SecureString -String "Q2werty7" -AsPlainText -Force
 
 # Luodaan käyttäjät listassa ja aktivoidaan tunnukset
 $Lista | New-ADUser -Enabled 1 -AccountPassword $Salasana -ChangePasswordAtLogon 1
-´´´
+
+```
 
 ### Käyttäjätilien dokumentointi CSV-tiedostoon
-´´´
+
+```
 # Luetaan AD:n käyttäjätilit ja tallennetaan CSV-tiedostoksi
 #===========================================================
 
 # Määritellään tiedoston nimi ja polku
-$Tiedosto = "C:\Users\adminitrator\documents\kaikkikäyttäjät2.csv"
+$Tiedosto = "C:\Users\administrator\documents\kaikkikäyttäjät2.csv"
 
 # Luetaan AD:n tiedot ja tallennetaan ne tiedostoon, välimerkiksi ; ja koodaus Unicode Exceliä varten
 Get -ADUser -filter * -Properties Description | Exbort-Csv -Path $Tiedosto -Delimiter ";" -Encoding Unicode
 
-´´´
+```
 ### Käyttäjien lisääminen ryhmään
 
-´´´
+```
 # LISÄÄ KÄYTTÄJÄT RYHMÄÄN CSV-TIEDOSTOSTA
 # =======================================
 
@@ -69,6 +69,6 @@ foreach($Rivi in $Lista)
 $Ilmoitus = "Ryhmään " + $Ryhmä + " lisättiin " + $Laskuri + " uutta jäsentä"
 
 Write-Warning $Ilmoitus
-´´´
+```
 > 💡 Esimerkkiskrittien Excel- ja CSV-tiedostot löytyvät Code-sivustolta.
  
